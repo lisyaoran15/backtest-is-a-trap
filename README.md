@@ -1,7 +1,9 @@
-# backtest-is-a-trap
+# some-research-about-approve-model-in-banking
 
-backtest makes us think that our model is ok
+i dont know what i will do in this repo:
 
-but i think it is bare minimum (or i am wrong)
-
-present a/b test with test desgin that validating new model is ok to deploy
+- build model with 2 methods: lr with woe transform method & boosting with lr calibration
+  -> present some differences in these 2 method and calibration knowledge
+- optimize cutoff approve strategy: cutoff with KS optimization, business-driven optimization with constraints
+- reject inference
+- some metrics for monitoring features and models
