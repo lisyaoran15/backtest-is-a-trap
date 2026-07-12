@@ -1,0 +1,14 @@
+{
+  "xgb": {
+    "gini_train": 0.6066,
+    "gini_test": 0.5421,
+    "gini_oot": 0.5348,
+    "gap_train_test": 0.0646,
+    "gap_test_oot": 0.0073
+  },
+  "lr_calibrated": {
+    "gini_train": 0.6327,
+    "gini_test": 0.5394,
+    "gini_oot": 0.5321
+  }
+}
