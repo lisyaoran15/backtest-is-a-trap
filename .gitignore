@@ -9,3 +9,6 @@ datasets/
 *.json
 *.sql
 *.sqlite3
+
+data/
+models/
